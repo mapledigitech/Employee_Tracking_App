@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "ConstructTrack Worker",
+    "slug": "constructtrack-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.constructtrack.mobile",
+      "infoPlist": {
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "ConstructTrack needs your location to automatically track your work hours at job sites.",
+        "NSLocationWhenInUseUsageDescription": "ConstructTrack needs your location to automatically track your work hours at job sites.",
+        "UIBackgroundModes": ["location"]
+      }
+    },
+    "android": {
+      "package": "com.constructtrack.mobile",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    }
+  }
+}

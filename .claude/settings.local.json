@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(supabase init:*)",
+      "Bash(npm run supabase:status:*)",
+      "Bash(....combined_migrations.sql)",
+      "Bash(copy \"C:\\Users\\amoussa\\OneDrive - Southern Alberta Institute of Technology\\Desktop\\MapleDigiTech\\Tracking_App\\supabase\\seed.sql\" \"C:\\Users\\amoussa\\OneDrive - Southern Alberta Institute of Technology\\Desktop\\MapleDigiTech\\Tracking_App\\setup_cloud_seed.sql\")",
+      "Bash(npx expo install expo@latest)",
+      "Bash(npx expo install:*)",
+      "Bash(npm install:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
